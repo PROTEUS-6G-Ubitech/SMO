@@ -1,0 +1,47 @@
+{
+  "intentId": "slice-long",
+  "intentType": "network-slice",
+  "objectives": {
+    "serviceType": "URLLC",
+    "latency": {
+        "type": "two-way-delay-maximum",
+        "bound": "2",
+        "metric-unit": "milliseconds"
+    },
+    "connectivity": {
+        "type": "any-to-any",
+        "id": "cg-long",
+        "connectivity-construct":{
+            "id": "cc-long",
+            "sdps": [
+                {
+                    "sdp-id": "Ethernet110"
+                },
+                {
+                    "sdp-id": "Ethernet220"
+                }
+            ]
+        }
+    }
+  },
+  "constraints": {
+    "orderDate": "2025-09-09T10:00:00Z",
+    "testbed": "CNIT",
+    "location": "Italy"
+  },
+  "metadata": {
+    "sliceId": "slice-long",
+    "endpoints": [
+      {
+        "id": "Ethernet110",
+        "node": "Phoenix-1",
+        "ipv4": "10.10.1.1/24"
+      },
+      {
+        "id": "Ethernet220",
+        "node": "Phoenix-2",
+        "ipv4": "10.10.2.1/24"
+      }
+    ]
+  }
+}

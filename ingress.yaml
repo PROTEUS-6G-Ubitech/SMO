@@ -1,0 +1,21 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: hypo-ingress-smo
+  namespace: smo
+  annotations:
+    nginx.ingress.kubernetes.io/ssl-redirect: "false"
+    nginx.ingress.kubernetes.io/rewrite-target: /api/$2
+spec:
+  ingressClassName: nginx
+  rules:
+  - host: hypo.ubitech.eu
+    http:
+      paths:
+      - path: /smo/api(/|$)(.*)
+        pathType: ImplementationSpecific
+        backend:
+          service:
+            name: smo
+            port:
+              number: 8080

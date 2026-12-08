@@ -1,0 +1,9 @@
+{
+  "id": "eac0ed07-7961-4437-a0ee-3c2f45656075",
+  "name": "Functional Split 8 - OCUDU",
+  "serviceSpecification": {
+    "id": "eac0ed07-7961-4437-a0ee-3c2f45656075",
+    "name": "Functional Split 8 - OCUDU",
+    "href": "http://host:port/tmf-api/serviceCatalogManagement/v4/serviceSpecification/"
+  }
+}

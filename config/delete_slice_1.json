@@ -1,0 +1,9 @@
+{
+    "ietf-network-slice-service:network-slice-services": {
+        "slice-service": [
+            {
+                "id": "ecoc25-short-path-33420fa7-0317-407a-a6a7-47a6d7c5041d"
+            }
+        ]
+    }
+}

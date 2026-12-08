@@ -1,0 +1,9 @@
+{
+  "id": "a2d0ae5b-23df-4df7-967c-28a5594d02c7",
+  "name": "Functional Split 2 - CU",
+  "serviceSpecification": {
+    "id": "a2d0ae5b-23df-4df7-967c-28a5594d02c7",
+    "name": "Functional Split 2 - CU",
+    "href": "http://host:port/tmf-api/serviceCatalogManagement/v4/serviceSpecification/"
+  }
+}

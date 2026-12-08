@@ -1,0 +1,66 @@
+{
+    "service_id": {
+        "context_id": {"context_uuid": {"uuid": "admin"}},
+        "service_uuid": {"uuid": "fs7.2-p4-service-l3-backhaul"}
+    },
+    "name": "fs7.2-p4-service-l3-backhaul",
+    "service_type": "SERVICETYPE_L3NM",
+    "service_endpoint_ids": [
+        {
+            "device_id": {"device_uuid": {"uuid": "sw-backhaul"}},
+            "endpoint_uuid": {"uuid": "1"}
+        },
+        {
+            "device_id": {"device_uuid": {"uuid": "sw-backhaul"}},
+            "endpoint_uuid": {"uuid": "2"}
+        }
+    ],
+    "service_config": {
+        "config_rules": [
+            {
+                "action": "CONFIGACTION_SET",
+                "custom": {
+                    "resource_key": "/settings",
+                    "resource_value": {
+                        "switch_info": [
+                            {
+                                "sw-backhaul": {
+                                    "arch": "v1model",
+                                    "dpid": 1,
+                                    "fwd_type": "ipv4-unicast",
+                                    "routing_type": "simple",
+                                    "port_list": [
+                                        {
+                                            "port_id": 2,
+                                            "port_type": "host",
+                                            "vlan_id": 4094
+                                        }
+                                    ],
+                                    "routing_list": [
+                                        {
+                                            "port_id": 2,
+                                            "next_id": 6,
+                                            "ipv4_dst": "10.0.0.5",
+                                            "ipv4_prefix_len": 32,
+                                            "mac_src": "26:ae:a4:84:07:3e",
+                                            "mac_dst": "f6:5a:d5:60:08:65"
+                                        },
+                                        {
+                                            "port_id": 2,
+                                            "next_id": 7,
+                                            "ipv4_dst": "10.0.0.3",
+                                            "ipv4_prefix_len": 32,
+                                            "mac_src": "26:ae:a4:84:07:3e",
+                                            "mac_dst": "ae:be:49:c8:0d:bc"
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    }
+                }
+            }
+        ]
+    },
+    "service_constraints": []
+}

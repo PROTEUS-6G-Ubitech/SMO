@@ -1,0 +1,46 @@
+{
+    "links": [
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-gnb/eth1==sw-backhaul/2"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-gnb"}},      "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}}, "endpoint_uuid": {"uuid": "2"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-backhaul/2==5g-gnb/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}}, "endpoint_uuid": {"uuid": "2"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-gnb"}},      "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-backhaul/2==5g-cn/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}}, "endpoint_uuid": {"uuid": "2"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-cn"}},       "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-cn/eth1==sw-backhaul/2"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-cn"}},       "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}}, "endpoint_uuid": {"uuid": "2"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-cn/eth1==data-network/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-cn"}},        "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "data-network"}}, "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "data-network/eth1==5g-cn/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "data-network"}}, "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-cn"}},        "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-backhaul/4==tfs-sdn-controller/mgmt"}}, "link_type": "LINKTYPE_MANAGEMENT", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}},        "endpoint_uuid": {"uuid": "4"}},
+                {"device_id": {"device_uuid": {"uuid": "tfs-sdn-controller"}}, "endpoint_uuid": {"uuid": "mgmt"}}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,250 @@
+{
+    "ietf-network-slice-service:network-slice-services": {
+        "slo-sle-templates": {
+            "slo-sle-template": [
+                {
+                    "id": "high-BW-template",
+                    "description": "take the highest BW forwarding path"
+                },
+                {
+                    "id": "low-latency-template",
+                    "description": "lowest possible latency forwarding behavior"
+                }
+            ]
+        },
+        "slice-service": [
+            {
+                "id": "slice",
+                "description": "example slice5",
+                "service-tags": {
+                    "tag-type": [
+                        {
+                            "tag-type": "service",
+                            "tag-type-value": [
+                                "L3"
+                            ]
+                        }
+                    ]
+                },
+                "service-slo-sle-policy": {
+                    "description": "video-policy",
+                    "slo-policy": {
+                        "metric-bound": [
+                            {
+                                "metric-type": "one-way-bandwidth",
+                                "metric-unit": "Mbps",
+                                "bound": "1000"
+                            },
+                            {
+                                "metric-type": "two-way-delay-maximum",
+                                "metric-unit": "milliseconds",
+                                "bound": "100"
+                            }
+                        ],
+                        "availability": "three-nines",
+                        "mtu": 1500
+                    }
+                },
+                "status": {
+                    "admin-status": {
+                        "status": "ietf-vpn-common:admin-up"
+                    }
+                },
+                "sdps": {
+                    "sdp": [
+                        {
+                            "id": "T1.1",
+                            "node-id": "PE-A",
+                            "service-match-criteria": {
+                                "match-criterion": [
+                                    {
+                                        "index": 1,
+                                        "match-type": [
+                                            {
+                                                "type": "any"
+                                            }
+                                        ],
+                                        "target-connection-group-id": "matrix5",
+                                        "connection-group-sdp-role": "ietf-vpn-common:spoke-role"
+                                    }
+                                ]
+                            },
+                            "attachment-circuits": {
+                                "attachment-circuit": [
+                                    {
+                                        "id": "acT1.1",
+                                        "description": "ACT1.1 connected to device T1.1",
+                                        "ac-node-id": "PE-A",
+                                        "ac-tp-id": "GigabitEthernet5/0/0/2",
+                                        "ac-ipv4-address": "192.0.2.1",
+                                        "ac-ipv4-prefix-length": 26,
+                                        "ac-tags": {
+                                            "ac-tag": [
+                                                {
+                                                    "tag-type": "vlan-id",
+                                                    "tag-type-value": [
+                                                        "100"
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "id": "T1.2",
+                            "node-id": "PE-A",
+                            "service-match-criteria": {
+                                "match-criterion": [
+                                    {
+                                        "index": 1,
+                                        "match-type": [
+                                            {
+                                                "type": "any"
+                                            }
+                                        ],
+                                        "target-connection-group-id": "matrix5",
+                                        "connection-group-sdp-role": "ietf-vpn-common:spoke-role"
+                                    }
+                                ]
+                            },
+                            "attachment-circuits": {
+                                "attachment-circuit": [
+                                    {
+                                        "id": "acT1.2.1",
+                                        "description": "ACT1.2 connected to device T1.2",
+                                        "ac-node-id": "PE-A",
+                                        "ac-tp-id": "GigabitEthernet7/0/0/5",
+                                        "ac-ipv4-address": "198.51.100.1",
+                                        "ac-ipv4-prefix-length": 26,
+                                        "ac-tags": {
+                                            "ac-tag": [
+                                                {
+                                                    "tag-type": "vlan-id",
+                                                    "tag-type-value": [
+                                                        "200"
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "id": "T1.3",
+                            "node-id": "PE-B",
+                            "service-match-criteria": {
+                                "match-criterion": [
+                                    {
+                                        "index": 1,
+                                        "match-type": [
+                                            {
+                                                "type": "any"
+                                            }
+                                        ],
+                                        "target-connection-group-id": "matrix5",
+                                        "connection-group-sdp-role": "ietf-vpn-common:spoke-role"
+                                    }
+                                ]
+                            },
+                            "attachment-circuits": {
+                                "attachment-circuit": [
+                                    {
+                                        "id": "acT1.3",
+                                        "description": "AC13a connected to device T1.3",
+                                        "ac-node-id": "PE-B",
+                                        "ac-tp-id": "GigabitEthernet8/0/0/6",
+                                        "ac-ipv4-address": "192.0.2.65",
+                                        "ac-ipv4-prefix-length": 26,
+                                        "ac-tags": {
+                                            "ac-tag": [
+                                                {
+                                                    "tag-type": "vlan-id",
+                                                    "tag-type-value": [
+                                                        "101"
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "id": "T2.1",
+                            "node-id": "PE-C",
+                            "service-match-criteria": {
+                                "match-criterion": [
+                                    {
+                                        "index": 1,
+                                        "match-type": [
+                                            {
+                                                "type": "any"
+                                            }
+                                        ],
+                                        "target-connection-group-id": "matrix5",
+                                        "connection-group-sdp-role": "ietf-vpn-common:hub-role"
+                                    }
+                                ]
+                            },
+                            "attachment-circuits": {
+                                "attachment-circuit": [
+                                    {
+                                        "id": "acT2.1",
+                                        "description": "AC2.1 connected to device T2.1",
+                                        "ac-node-id": "PE-C",
+                                        "ac-tp-id": "GigabitEthernet4/0/0/3",
+                                        "ac-ipv4-address": "192.0.2.129",
+                                        "ac-ipv4-prefix-length": 26,
+                                        "ac-tags": {
+                                            "ac-tag": [
+                                                {
+                                                    "tag-type": "vlan-id",
+                                                    "tag-type-value": [
+                                                        "100"
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                "connection-groups": {
+                    "connection-group": [
+                        {
+                            "id": "matrix5",
+                            "connectivity-type": "ietf-vpn-common:hub-spoke",
+                            "connectivity-construct": [
+                                {
+                                    "id": "1",
+                                    "p2mp-sender-sdp": "T2.1",
+                                    "p2mp-receiver-sdp": [
+                                        "T1.1",
+                                        "T1.2",
+                                        "T1.3"
+                                    ],
+                                    "service-slo-sle-policy": {
+                                        "slo-policy": {
+                                            "metric-bound": [
+                                                {
+                                                    "metric-type": "one-way-delay-maximum",
+                                                    "metric-unit": "milliseconds",
+                                                    "bound": "10"
+                                                }
+                                            ]
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

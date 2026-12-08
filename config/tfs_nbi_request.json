@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "sliceId": "slice",
+    "endpoints": [
+      {
+        "id": "T1.1",
+        "node": "PE-A",
+        "ipv4": "192.0.2.1/26",
+        "interface": "GigabitEthernet5/0/0/2",
+        "vlan": "100",
+        "role": "ietf-vpn-common:spoke-role"
+      },
+      {
+        "id": "T1.2",
+        "node": "PE-A",
+        "ipv4": "198.51.100.1/26",
+        "interface": "GigabitEthernet7/0/0/5",
+        "vlan": "200",
+        "role": "ietf-vpn-common:spoke-role"
+      },
+      {
+        "id": "T1.3",
+        "node": "PE-B",
+        "ipv4": "192.0.2.65/26",
+        "interface": "GigabitEthernet8/0/0/6",
+        "vlan": "101",
+        "role": "ietf-vpn-common:spoke-role"
+      },
+      {
+        "id": "T2.1",
+        "node": "PE-C",
+        "ipv4": "192.0.2.129/26",
+        "interface": "GigabitEthernet4/0/0/3",
+        "vlan": "100",
+        "role": "ietf-vpn-common:hub-role"
+      }
+    ]
+  },
+  "objectives": {
+    "bandwidth": {
+      "bound": "1000"
+    },
+    "latency": {
+      "bound": "100"
+    },
+    "connectivity": {
+      "type": "hub-spoke"
+    }
+  }
+}

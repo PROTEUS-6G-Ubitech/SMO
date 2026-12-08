@@ -1,0 +1,9 @@
+{
+  "id": "ff85976b-da46-470f-b2bf-1ae37e6f73e7",
+  "name": "Functional Split 7.2 - ProtO-RU Emulator",
+  "serviceSpecification": {
+    "id": "ff85976b-da46-470f-b2bf-1ae37e6f73e7",
+    "name": "Functional Split 7.2 - ProtO-RU Emulator",
+    "href": "http://host:port/tmf-api/serviceCatalogManagement/v4/serviceSpecification/"
+  }
+}

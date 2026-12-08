@@ -1,0 +1,13 @@
+# created by virtualenv automatically
+.venv/
+smo/venv/
+__pycache__/
+/Scripts
+/Lib
+*.pyc
+pyvenv.cfg
+# local configuration (contains credentials)
+.env
+
+# kubeconfig for the TFS cluster (contains admin credentials)
+ubi-tfs/descriptors/tfs-controller-config.config

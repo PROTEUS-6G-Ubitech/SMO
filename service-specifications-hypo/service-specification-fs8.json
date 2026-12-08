@@ -1,0 +1,378 @@
+{
+    "id": "eac0ed07-7961-4437-a0ee-3c2f45656075",
+    "href": "http://host:port/tmf-api/serviceCatalogManagement/v4/serviceSpecification/",
+    "name": "Functional Split 8 - OCUDU",
+    "description": "Specification for Functional Split 8",
+    "version": "1.0.0",
+    "lastUpdate": "2026-07-02T13:34:33Z",
+    "lifecycleStatus": "In study",
+    "specCharacteristic": [
+      {
+        "name": "Service artifact version",
+        "description": "Service artifact version tag. This tag denotes a specific version of the service artifact to be consummed. If ommitted, a default (e.g., latest) version of the service is consummed.",
+        "valueType": "TEXT",
+        "configurable": true,
+        "minCardinality": 0,
+        "maxCardinality": 1,
+        "isUnique": true,
+        "regex": null,
+        "extensible": true,
+        "id": null,
+        "@type": null,
+        "@schemaLocation": null,
+        "validFor": {
+          "startDateTime": "2024-05-14T10:11:43Z",
+          "endDateTime": "2043-12-20T15:23:53Z"
+        },
+        "@valueSchemaLocation": null,
+        "characteristicValueSpecification": [{
+            "valueType": null,
+            "isDefault": true,
+            "unitOfMeasure": null,
+            "validFor": null,
+            "valueFrom": 0,
+            "valueTo": 0,
+            "rangeInterval": null,
+            "regex": null,
+            "@type": null,
+            "@schemaLocation": null,
+            "value": {
+              "value": "3.6.1",
+              "alias": null
+            }
+          }],
+        "charSpecRelationship": []
+      },
+      {
+        "name": "Service package manager",
+        "description": "The package management tool used to package this service. This characteristic is of type enum with values: helm (default), kubernetes, or docker.",
+        "valueType": "ENUM",
+        "configurable": true,
+        "minCardinality": 1,
+        "maxCardinality": 1,
+        "isUnique": true,
+        "regex": null,
+        "extensible": true,
+        "id": null,
+        "@type": null,
+        "@schemaLocation": null,
+        "validFor": {
+          "startDateTime": "2024-05-14T10:11:43Z",
+          "endDateTime": "2043-12-20T15:23:53Z"
+        },
+        "@valueSchemaLocation": null,
+        "characteristicValueSpecification": [
+          {
+            "valueType": "TEXT",
+            "isDefault": false,
+            "unitOfMeasure": null,
+            "validFor": {
+              "startDateTime": "2024-05-14T10:11:43Z",
+              "endDateTime": "2043-12-20T15:23:53Z"
+            },
+            "valueFrom": 0,
+            "valueTo": 0,
+            "rangeInterval": null,
+            "regex": null,
+            "@type": null,
+            "@schemaLocation": null,
+            "value": {
+              "value": "docker",
+              "alias": null
+            }
+          },
+          {
+            "valueType": "TEXT",
+            "isDefault": true,
+            "unitOfMeasure": null,
+            "validFor": {
+              "startDateTime": "2024-05-14T10:11:43Z",
+              "endDateTime": "2043-12-20T15:23:53Z"
+            },
+            "valueFrom": 0,
+            "valueTo": 0,
+            "rangeInterval": null,
+            "regex": null,
+            "@type": null,
+            "@schemaLocation": null,
+            "value": {
+              "value": "helm",
+              "alias": null
+            }
+          },
+          {
+            "valueType": "TEXT",
+            "isDefault": false,
+            "unitOfMeasure": null,
+            "validFor": {
+              "startDateTime": "2024-05-14T10:11:43Z",
+              "endDateTime": "2043-12-20T15:23:53Z"
+            },
+            "valueFrom": 0,
+            "valueTo": 0,
+            "rangeInterval": null,
+            "regex": null,
+            "@type": null,
+            "@schemaLocation": null,
+            "value": {
+              "value": "kubernetes",
+              "alias": null
+            }
+          }
+        ],
+        "charSpecRelationship": []
+      },
+      {
+        "name": "Kubernetes Service Id",
+        "description": "The TMF API Id of the K8s Cluster which the user will order the deployment of its application",
+        "valueType": "TEXT",
+        "configurable": true,
+        "minCardinality": 0,
+        "maxCardinality": 1,
+        "isUnique": true,
+        "regex": null,
+        "extensible": true,
+        "id": null,
+        "@type": null,
+        "@schemaLocation": null,
+        "validFor": {
+          "startDateTime": "2024-05-14T10:11:43Z",
+          "endDateTime": "2043-12-20T15:23:53Z"
+        },
+        "@valueSchemaLocation": null,
+        "characteristicValueSpecification": [],
+        "charSpecRelationship": []
+      },
+      {
+        "name": "Service namespace(s)",
+        "description": "A (set of) namespace(s) where the service instance has been deployed.",
+        "valueType": "TEXT",
+        "configurable": false,
+        "minCardinality": 0,
+        "maxCardinality": 1,
+        "isUnique": true,
+        "regex": null,
+        "extensible": true,
+        "id": null,
+        "@type": null,
+        "@schemaLocation": null,
+        "validFor": {
+          "startDateTime": "2024-05-14T10:11:43Z",
+          "endDateTime": "2043-12-20T15:23:53Z"
+        },
+        "@valueSchemaLocation": null,
+        "characteristicValueSpecification": [],
+        "charSpecRelationship": []
+      },
+      {
+        "name": "Helm Package Configuration",
+        "description": "",
+        "valueType": "TEXT",
+        "configurable": true,
+        "minCardinality": 0,
+        "maxCardinality": 1,
+        "isUnique": true,
+        "regex": null,
+        "extensible": true,
+        "id": null,
+        "@type": null,
+        "@schemaLocation": null,
+        "validFor": {
+          "startDateTime": "2024-05-14T10:11:43Z",
+          "endDateTime": "2043-12-20T15:23:53Z"
+        },
+        "@valueSchemaLocation": null,
+        "characteristicValueSpecification": [],
+        "charSpecRelationship": []
+      },
+      {
+        "name": "Service name",
+        "description": "A service name to onboard onto the TMF service catalog.",
+        "valueType": "TEXT",
+        "configurable": true,
+        "minCardinality": 1,
+        "maxCardinality": 1,
+        "isUnique": true,
+        "regex": null,
+        "extensible": true,
+        "id": null,
+        "@type": null,
+        "@schemaLocation": null,
+        "validFor": {
+          "startDateTime": "2024-05-14T10:11:43Z",
+          "endDateTime": "2043-12-20T15:23:53Z"
+        },
+        "@valueSchemaLocation": null,
+        "characteristicValueSpecification": [{
+            "valueType": null,
+            "isDefault": true,
+            "unitOfMeasure": null,
+            "validFor": null,
+            "valueFrom": 0,
+            "valueTo": 0,
+            "rangeInterval": null,
+            "regex": null,
+            "@type": null,
+            "@schemaLocation": null,
+            "value": {
+              "value": "ocudu-gnb-fs8",
+              "alias": null
+            }
+          }],
+        "charSpecRelationship": []
+      },
+      {
+        "name": "Cluster Manager",
+        "description": "Type of compute cluster manager technology. This specification supports only vanilla Kubernetes cluster managers.",
+        "valueType": "ENUM",
+        "configurable": true,
+        "minCardinality": 1,
+        "maxCardinality": 1,
+        "isUnique": true,
+        "regex": null,
+        "extensible": true,
+        "id": null,
+        "@type": null,
+        "@schemaLocation": null,
+        "validFor": {
+          "startDateTime": "2024-05-14T10:11:43Z",
+          "endDateTime": "2043-12-20T15:23:53Z"
+        },
+        "@valueSchemaLocation": null,
+        "characteristicValueSpecification": [
+          {
+            "valueType": "TEXT",
+            "isDefault": true,
+            "unitOfMeasure": null,
+            "validFor": {
+              "startDateTime": "2024-05-14T10:11:43Z",
+              "endDateTime": "2043-12-20T15:23:53Z"
+            },
+            "valueFrom": 0,
+            "valueTo": 0,
+            "rangeInterval": null,
+            "regex": null,
+            "@type": null,
+            "@schemaLocation": null,
+            "value": {
+              "value": "kubernetes",
+              "alias": null
+            }
+          }
+        ],
+        "charSpecRelationship": []
+      },
+      {
+        "name": "Base service registry/repository URL",
+        "description": "The URL of a software registry or repository, where the service manifests are stored.",
+        "valueType": "TEXT",
+        "configurable": true,
+        "minCardinality": 1,
+        "maxCardinality": 1,
+        "isUnique": true,
+        "regex": null,
+        "extensible": true,
+        "id": null,
+        "@type": null,
+        "@schemaLocation": null,
+        "validFor": {
+          "startDateTime": "2024-05-14T10:11:43Z",
+          "endDateTime": "2043-12-20T15:23:53Z"
+        },
+        "@valueSchemaLocation": null,
+        "characteristicValueSpecification": [{
+            "valueType": null,
+            "isDefault": true,
+            "unitOfMeasure": null,
+            "validFor": null,
+            "valueFrom": 0,
+            "valueTo": 0,
+            "rangeInterval": null,
+            "regex": null,
+            "@type": null,
+            "@schemaLocation": null,
+            "value": {
+              "value": "oci://registry.ubitech.eu/",
+              "alias": null
+            }
+          }],
+        "charSpecRelationship": []
+      },
+      {
+        "name": "Service endpoint(s)",
+        "description": "A (set of) endpoint(s) exposed by the service.",
+        "valueType": "TEXT",
+        "configurable": false,
+        "minCardinality": 0,
+        "maxCardinality": 1,
+        "isUnique": true,
+        "regex": null,
+        "extensible": true,
+        "id": null,
+        "@type": null,
+        "@schemaLocation": null,
+        "validFor": {
+          "startDateTime": "2024-05-14T10:11:43Z",
+          "endDateTime": "2043-12-20T15:23:53Z"
+        },
+        "@valueSchemaLocation": null,
+        "characteristicValueSpecification": [],
+        "charSpecRelationship": []
+      },
+      {
+        "name": "Service artifact identifier in service registry/repository",
+        "description": "Service artifact identifier in service repository/registry. This identifier should point to a specific artifact in a service registry/repository.",
+        "valueType": "TEXT",
+        "configurable": true,
+        "minCardinality": 1,
+        "maxCardinality": 1,
+        "isUnique": true,
+        "regex": null,
+        "extensible": true,
+        "id": null,
+        "@type": null,
+        "@schemaLocation": null,
+        "validFor": {
+          "startDateTime": "2024-05-14T10:11:43Z",
+          "endDateTime": "2043-12-20T15:23:53Z"
+        },
+        "@valueSchemaLocation": null,
+        "characteristicValueSpecification": [{
+            "valueType": null,
+            "isDefault": true,
+            "unitOfMeasure": null,
+            "validFor": null,
+            "valueFrom": 0,
+            "valueTo": 0,
+            "rangeInterval": null,
+            "regex": null,
+            "@type": null,
+            "@schemaLocation": null,
+            "value": {
+              "value": "nsit/eu-projects/proteus-6g/ocudu-helm-functional-splits/ocudu-gnb-fs8",
+              "alias": null
+            }
+          }],
+        "charSpecRelationship": []
+      }
+    ],
+    "relatedParty": [
+      {
+        "id": "d4da96a5-9990-4dc1-80f8-736c32135f7a",
+        "href": "https://serverRoot/tmf-api/party/v4/organization/",
+        "name": "UBITECH",
+        "@baseType": "BaseEntity",
+        "@type": "organization"
+      }
+    ],
+    "serviceSpecRelationship": [
+      {
+        "id": "bb4f3d66-5350-49ea-8b31-ff325f149200",
+        "relationshipType": "PARENT_SPECIFICATION",
+        "name": "service-spec-end-user-cfs"
+      }
+    ],
+    "@type": "CustomerFacingServiceSpecification",
+    "attachment": []
+  }
+  

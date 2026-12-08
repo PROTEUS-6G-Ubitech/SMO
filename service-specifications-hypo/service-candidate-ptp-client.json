@@ -1,0 +1,9 @@
+{
+  "id": "7c5dc07c-fd82-4f3f-b56d-84df96906b72",
+  "name": "PTP - Client",
+  "serviceSpecification": {
+    "id": "7c5dc07c-fd82-4f3f-b56d-84df96906b72",
+    "name": "PTP - Client",
+    "href": "http://host:port/tmf-api/serviceCatalogManagement/v4/serviceSpecification/"
+  }
+}

@@ -1,0 +1,246 @@
+{
+    "contexts": [
+        {"context_id": {"context_uuid": {"uuid": "admin"}}}
+    ],
+    "topologies": [
+        {"topology_id": {"context_id": {"context_uuid": {"uuid": "admin"}}, "topology_uuid": {"uuid": "admin"}}}
+    ],
+    "devices": [
+        {
+            "device_id": {"device_uuid": {"uuid": "tfs-sdn-controller"}},
+            "name": "tfs-sdn-controller",
+            "device_type": "teraflowsdn",
+            "device_drivers": ["DEVICEDRIVER_UNDEFINED"],
+            "device_config": {"config_rules": [
+                {"action": 1, "custom": {"resource_key": "_connect/address", "resource_value": "127.0.0.1"}},
+                {"action": 1, "custom": {"resource_key": "_connect/port", "resource_value": "0"}},
+                {"action": 1, "custom": {"resource_key": "_connect/settings", "resource_value": {
+                    "endpoints": [
+                        {"uuid": "mgmt", "name": "mgmt", "type": "mgmt-int"}
+                    ]
+                }}}
+            ]}
+        },
+        {
+            "device_id": {"device_uuid": {"uuid": "5g-ru"}},
+            "device_type": "packet-radio-router",
+            "device_drivers": ["DEVICEDRIVER_UNDEFINED"],
+            "device_config": {
+                "config_rules": [
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/address", "resource_value": "127.0.0.1"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/port", "resource_value": "0"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/settings", "resource_value": {
+                        "endpoints": [{"uuid": "eth1", "name": "eth1", "type": "copper"}]
+                    }}}
+                ]
+            }
+        },
+        {
+            "device_id": {"device_uuid": {"uuid": "5g-du"}},
+            "device_type": "oran-du",
+            "device_drivers": ["DEVICEDRIVER_UNDEFINED"],
+            "device_config": {
+                "config_rules": [
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/address", "resource_value": "127.0.0.1"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/port", "resource_value": "0"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/settings", "resource_value": {
+                        "endpoints": [
+                            {"uuid": "eth1", "name": "eth1", "type": "copper"}
+                        ]
+                    }}}
+                ]
+            }
+        },
+        {
+            "device_id": {"device_uuid": {"uuid": "sw-midhaul"}},
+            "device_type": "p4-switch",
+            "device_drivers": ["DEVICEDRIVER_P4"],
+            "name": "sw-midhaul",
+            "device_config": {
+                "config_rules": [
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/address", "resource_value": "192.168.5.226"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/port", "resource_value": "50001"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/settings", "resource_value": {
+                        "id": 1,
+                        "name": "sw-midhaul",
+                        "vendor": "Open Networking Foundation",
+                        "hw_ver": "BMv2 simple_switch",
+                        "sw_ver": "Stratum",
+                        "timeout": 60,
+                        "p4bin": "/root/p4/bmv2.json",
+                        "p4info": "/root/p4/p4info.txt",
+                        "endpoints": [
+                            {"uuid": "1", "name": "1", "type": "port-dataplane"},
+                            {"uuid": "2", "name": "2", "type": "port-dataplane"},
+                            {"uuid": "3", "name": "3", "type": "port-controlplane"},
+                            {"uuid": "4", "name": "4", "type": "port-controlplane"}
+                        ]
+                    }}}
+                ]
+            }
+        },
+        {
+            "device_id": {"device_uuid": {"uuid": "5g-cu"}},
+            "device_type": "oran-cu",
+            "device_drivers": ["DEVICEDRIVER_UNDEFINED"],
+            "device_config": {
+                "config_rules": [
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/address", "resource_value": "127.0.0.1"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/port", "resource_value": "0"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/settings", "resource_value": {
+                        "endpoints": [
+                            {"uuid": "eth1", "name": "eth1", "type": "copper"},
+                            {"uuid": "eth2", "name": "eth2", "type": "copper"}
+                        ]
+                    }}}
+                ]
+            }
+        },
+        {
+            "device_id": {"device_uuid": {"uuid": "sw-backhaul"}},
+            "device_type": "p4-switch",
+            "device_drivers": ["DEVICEDRIVER_P4"],
+            "name": "sw-backhaul",
+            "device_config": {
+                "config_rules": [
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/address", "resource_value": "192.168.5.227"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/port", "resource_value": "50001"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/settings", "resource_value": {
+                        "id": 1,
+                        "name": "sw-backhaul",
+                        "vendor": "Open Networking Foundation",
+                        "hw_ver": "BMv2 simple_switch",
+                        "sw_ver": "Stratum",
+                        "timeout": 60,
+                        "p4bin": "/root/p4/bmv2.json",
+                        "p4info": "/root/p4/p4info.txt",
+                        "endpoints": [
+                            {"uuid": "1", "name": "1", "type": "port-dataplane"},
+                            {"uuid": "2", "name": "2", "type": "port-dataplane"},
+                            {"uuid": "3", "name": "3", "type": "port-controlplane"},
+                            {"uuid": "4", "name": "4", "type": "port-controlplane"}
+                        ]
+                    }}}
+                ]
+            }
+        },
+        {
+            "device_id": {"device_uuid": {"uuid": "5g-cn"}},
+            "device_type": "oran-cn",
+            "device_drivers": ["DEVICEDRIVER_UNDEFINED"],
+            "device_config": {
+                "config_rules": [
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/address", "resource_value": "127.0.0.1"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/port", "resource_value": "0"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/settings", "resource_value": {
+                        "endpoints": [
+                            {"uuid": "eth1", "name": "eth1", "type": "copper"}
+                        ]
+                    }}}
+                ]
+            }
+        },
+        {
+            "device_id": {"device_uuid": {"uuid": "data-network"}},
+            "device_type": "network",
+            "device_drivers": ["DEVICEDRIVER_UNDEFINED"],
+            "device_config": {
+                "config_rules": [
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/address", "resource_value": "127.0.0.1"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/port", "resource_value": "0"}},
+                    {"action": "CONFIGACTION_SET", "custom": {"resource_key": "_connect/settings", "resource_value": {
+                        "endpoints": [
+                            {"uuid": "eth1", "name": "eth1", "type": "copper"}
+                        ]
+                    }}}
+                ]
+            }
+        }
+    ],
+    "links": [
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-ru/eth1==5g-du/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-ru"}},   "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-du"}},   "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-du/eth1==5g-ru/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-du"}},   "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-ru"}},   "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-du/eth1==sw-midhaul/1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-du"}},      "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "sw-midhaul"}}, "endpoint_uuid": {"uuid": "1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-midhaul/1==5g-du/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-midhaul"}}, "endpoint_uuid": {"uuid": "1"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-du"}},      "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-midhaul/1==5g-cu/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-midhaul"}}, "endpoint_uuid": {"uuid": "1"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-cu"}},      "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-cu/eth1==sw-midhaul/1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-cu"}},      "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "sw-midhaul"}}, "endpoint_uuid": {"uuid": "1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-cu/eth2==sw-backhaul/2"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-cu"}},       "endpoint_uuid": {"uuid": "eth2"}},
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}}, "endpoint_uuid": {"uuid": "2"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-backhaul/2==5g-cu/eth2"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}}, "endpoint_uuid": {"uuid": "2"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-cu"}},       "endpoint_uuid": {"uuid": "eth2"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-backhaul/2==5g-cn/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}}, "endpoint_uuid": {"uuid": "2"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-cn"}},       "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-cn/eth1==sw-backhaul/2"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-cn"}},       "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}}, "endpoint_uuid": {"uuid": "2"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-cn/eth1==data-network/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-cn"}},        "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "data-network"}}, "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "data-network/eth1==5g-cn/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "data-network"}}, "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-cn"}},        "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-midhaul/4==tfs-sdn-controller/mgmt"}}, "link_type": "LINKTYPE_MANAGEMENT", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-midhaul"}},         "endpoint_uuid": {"uuid": "4"}},
+                {"device_id": {"device_uuid": {"uuid": "tfs-sdn-controller"}}, "endpoint_uuid": {"uuid": "mgmt"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-backhaul/4==tfs-sdn-controller/mgmt"}}, "link_type": "LINKTYPE_MANAGEMENT", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}},        "endpoint_uuid": {"uuid": "4"}},
+                {"device_id": {"device_uuid": {"uuid": "tfs-sdn-controller"}}, "endpoint_uuid": {"uuid": "mgmt"}}
+            ]
+        }
+    ]
+}

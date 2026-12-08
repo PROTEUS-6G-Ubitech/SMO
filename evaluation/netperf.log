@@ -1,0 +1,61 @@
+### FS2 midhaul DU->CU (10.0.0.1 -> 10.0.0.3) 2026-12-02T16:37:31Z
+100 packets transmitted, 100 received, 0% packet loss, time 22031ms
+rtt min/avg/max/mdev = 2.160/2.772/4.217/0.304 ms
+--- TCP UL
+tcp_mbps 0.0 retr 28
+--- TCP DL
+tcp_mbps 0.0 retr 28
+--- UDP 100M
+udp_mbps 100.0 jitter_ms 0 loss_pct 0
+### FS2 backhaul CU->core (10.0.0.3 -> 10.0.0.5) 2026-12-02T16:38:56Z
+100 packets transmitted, 100 received, 0% packet loss, time 22048ms
+rtt min/avg/max/mdev = 2.160/2.693/3.308/0.290 ms
+--- TCP UL
+tcp_mbps 0.0 retr 28
+--- TCP DL
+tcp_mbps 0.0 retr 28
+--- UDP 100M
+udp_mbps 100.0 jitter_ms 0 loss_pct 0
+UDP 1M: 1.0 Mbps rx, jitter 0.073 ms, loss 0 %
+UDP 2M: 2.0 Mbps rx, jitter 0.116 ms, loss 0 %
+UDP 4M: 4.0 Mbps rx, jitter 0.45 ms, loss 0 %
+UDP 6M: 5.34 Mbps rx, jitter 1.185 ms, loss 10.98 %
+UDP 8M: 5.28 Mbps rx, jitter 1.015 ms, loss 34.01 %
+UDP 12M: 5.34 Mbps rx, jitter 0.888 ms, loss 55.53 %
+UDP 20M: 5.31 Mbps rx, jitter 0.778 ms, loss 73.42 %
+UDP 20M len 400: 1.73 Mbps rx 471 pps
+UDP 20M len 1400: 6.21 Mbps rx 484 pps
+UDP 20M len 4000: 20.0 Mbps rx 500 pps
+TCP MSS1200: 0.69 Mbps retr 725
+### FS2 midhaul DU->CU (10.0.0.1 -> 10.0.0.3) 2026-12-02T16:43:55Z
+RTT P4 transport: 100 packets transmitted, 100 received, 0% packet loss, time 22014ms rtt min/avg/max/mdev = 2.357/2.866/4.170/0.254 ms 
+RTT direct mgmt (reference): rtt min/avg/max/mdev = 0.158/0.242/0.530/0.049 ms
+UDP 4M len1200 UL: 4.0 Mbps rx, jitter 0.514 ms, loss 0 %
+UDP 4M len1200 DL: 4.0 Mbps rx, jitter 0.556 ms, loss 0 %
+UDP sat 20M len1400 UL: 6.03 Mbps rx, jitter 0.966 ms, loss 69.86 %
+UDP sat 20M len1400 DL: 8.5 Mbps rx, jitter 0.597 ms, loss 57.52 %
+TCP MSS1200 UL: 0.71 Mbps retr 732
+### FS2 backhaul CU->core (10.0.0.3 -> 10.0.0.5) 2026-12-02T16:45:57Z
+RTT P4 transport: 100 packets transmitted, 100 received, 0% packet loss, time 22036ms rtt min/avg/max/mdev = 2.215/2.986/5.838/0.423 ms 
+RTT direct mgmt (reference): rtt min/avg/max/mdev = 0.096/0.168/0.226/0.030 ms
+UDP 4M len1200 UL: 4.0 Mbps rx, jitter 0.551 ms, loss 0 %
+UDP 4M len1200 DL: 4.0 Mbps rx, jitter 0.568 ms, loss 0 %
+UDP sat 20M len1400 UL: 5.91 Mbps rx, jitter 0.646 ms, loss 70.46 %
+UDP sat 20M len1400 DL: 8.05 Mbps rx, jitter 0.835 ms, loss 59.76 %
+TCP MSS1200 UL: 1.17 Mbps retr 840
+### FS8 backhaul gNB->core (10.0.0.1 -> 10.0.0.5) 2026-12-02T16:49:00Z
+RTT P4 transport: 100 packets transmitted, 100 received, 0% packet loss, time 22029ms rtt min/avg/max/mdev = 2.449/3.067/3.648/0.241 ms 
+RTT direct mgmt (reference): rtt min/avg/max/mdev = 0.182/0.259/0.352/0.040 ms
+UDP 4M len1200 UL: 4.0 Mbps rx, jitter 1.288 ms, loss 0 %
+UDP 4M len1200 DL: 3.77 Mbps rx, jitter 1.333 ms, loss 5.83 %
+UDP sat 20M len1400 UL: 5.04 Mbps rx, jitter 1.86 ms, loss 74.79 %
+UDP sat 20M len1400 DL: 10.5 Mbps rx, jitter 1.219 ms, loss 47.48 %
+TCP MSS1200 UL: 0.54 Mbps retr 587
+### FS7.2 backhaul gNB->core (10.0.0.3 -> 10.0.0.5) 2026-12-02T16:52:18Z
+RTT P4 transport: 100 packets transmitted, 100 received, 0% packet loss, time 21914ms rtt min/avg/max/mdev = 2.486/2.951/4.478/0.272 ms 
+RTT direct mgmt (reference): rtt min/avg/max/mdev = 0.134/0.202/0.565/0.084 ms
+UDP 4M len1200 UL: 4.0 Mbps rx, jitter 0.477 ms, loss 0 %
+UDP 4M len1200 DL: 4.0 Mbps rx, jitter 0.577 ms, loss 0 %
+UDP sat 20M len1400 UL: 6.12 Mbps rx, jitter 1.136 ms, loss 69.39 %
+UDP sat 20M len1400 DL: 0.0 Mbps rx, jitter 0.691 ms, loss 74.01 %
+TCP MSS1200 UL: 0.76 Mbps retr 832

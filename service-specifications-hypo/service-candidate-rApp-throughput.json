@@ -1,0 +1,9 @@
+{
+  "id": "1814053a-2d65-497d-996f-48eeb3182bd8",
+  "name": "Throughput Aware-FS - rApp",
+  "serviceSpecification": {
+    "id": "1814053a-2d65-497d-996f-48eeb3182bd8",
+    "name": "Throughput Aware-FS - rApp",
+    "href": "http://host:port/tmf-api/serviceCatalogManagement/v4/serviceSpecification/"
+  }
+}

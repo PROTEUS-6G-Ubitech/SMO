@@ -1,0 +1,45 @@
+{
+  "intentId": "T2.1_to_T1.1,T1.2",
+  "intentType": "network-slice",
+  "objectives": {
+    "serviceType": "URLLC",
+    "latency": {
+        "type": "two-way-delay-maximum",
+        "bound": "2",
+        "metric-unit": "milliseconds"
+    },
+    "connectivity": {
+        "type": "point-to-multipoint",
+        "id": "cg-long",
+        "connectivity-construct":{
+            "id": "cc-p2mp",
+            "root": "T2.1"
+        }
+    }
+  },
+  "constraints": {
+    "orderDate": "2025-09-23T10:00:00Z",
+    "testbed": "CNIT",
+    "location": "Italy"
+  },
+  "metadata": {
+    "sliceId": "slice-long",
+    "endpoints": [
+      {
+        "id": "T1.2",
+        "node": "T1.2",
+        "ipv4": "10.10.1.1/24"
+      },
+      {
+        "id": "T1.1",
+        "node": "T1.1",
+        "ipv4": "10.10.2.1/24"
+      },
+      {
+        "id": "T2.1",
+        "node": "T2.1",
+        "ipv4": "10.10.3.1/24"
+      }
+    ]
+  }
+}

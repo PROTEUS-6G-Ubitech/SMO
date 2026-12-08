@@ -1,0 +1,9 @@
+{
+  "id": "add62369-6319-457f-92c2-45aa66f97151",
+  "name": "PTP - Master",
+  "serviceSpecification": {
+    "id": "add62369-6319-457f-92c2-45aa66f97151",
+    "name": "PTP - Master",
+    "href": "http://host:port/tmf-api/serviceCatalogManagement/v4/serviceSpecification/"
+  }
+}

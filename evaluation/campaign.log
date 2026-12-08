@@ -1,0 +1,7 @@
+fs8 t0=1796225423 t1=1796225423 dur=0 resp=manual-operator-deploy
+fs8 window_end=1796226203
+fs72 t0=1796226203.905359243 t1=1796226259.375592735 dur=55.470233492 resp={"current_split":"fs72","message":"Successfully activated fs72 (4 package(s))","previous_split":"fs8","reason":"D5.3 KPI campaign","status":"ACKNOWLEDGED","triggered_by":"operator"}
+fs72 window_end=1796227039
+fs2 t0=1796227039.380492630 t1=1796227085.491360087 dur=46.110867457 resp={"current_split":"fs2","message":"Successfully activated fs2 (2 package(s))","previous_split":"fs72","reason":"D5.3 KPI campaign","status":"ACKNOWLEDGED","triggered_by":"operator"}
+fs2 window_end=1796227865
+DONE

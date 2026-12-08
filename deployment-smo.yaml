@@ -1,0 +1,120 @@
+# SMO Deployment — runs on the Control Cluster (192.168.5.140)
+# All config comes from the smo-config ConfigMap and smo-secrets Secret.
+# The SMO calls HypO (same node, port 30088) and InfluxDB/Prometheus
+# on the RAN/monitoring node (192.168.5.216) over the subnet.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: smo
+  namespace: smo
+  labels:
+    app: smo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: smo
+  template:
+    metadata:
+      labels:
+        app: smo
+    spec:
+      imagePullSecrets:
+        - name: registry-credentials
+      containers:
+        - name: smo
+          image: registry.ubitech.eu/nsit/eu-projects/proteus-6g/smo:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8080
+              name: http
+          envFrom:
+            - configMapRef:
+                name: smo-config
+            - secretRef:
+                name: smo-secrets
+          readinessProbe:
+            httpGet:
+              path: /api/health
+              port: 8080
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /api/health
+              port: 8080
+            initialDelaySeconds: 30
+            periodSeconds: 30
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: smo
+  namespace: smo
+  labels:
+    app: smo
+spec:
+  type: NodePort
+  selector:
+    app: smo
+  ports:
+    - port: 8080
+      targetPort: 8080
+      nodePort: 30080
+      name: http
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: smo-config
+  namespace: smo
+data:
+  # HypO / Maestro
+  MAESTRO_API_URL:    "http://192.168.5.140:30088/tmf-api/serviceOrdering/v4/serviceOrder"
+  HYPO_INVENTORY_URL: "http://192.168.5.140:30088/tmf-api/serviceInventory/v4/service"
+  KEYCLOAK_TOKEN_URL: "http://192.168.5.140:30081/realms/tmf/protocol/openid-connect/token"
+  KEYCLOAK_CLIENT_ID: "tmf-api"
+  KEYCLOAK_USERNAME:  "admin"
+
+  # Helm registry
+  HELM_REGISTRY_URL:  "oci://registry.ubitech.eu/"
+  HELM_REGISTRY_PATH: "nsit/eu-projects/proteus-6g/ocudu-helm-functional-splits"
+
+  # K8s clusters registered in HypO
+  HYPO_K8S_SERVICE_ID: "3b18fc52-a606-4ec1-b406-7b4af8be5512"   # RAN cluster (FS splits)
+  RAPP_K8S_SERVICE_ID: "85d39564-f1cd-4972-ae2a-9dcad9270421"   # Control cluster (rApp)
+
+  # Service spec IDs per package
+  RAPP_SPEC_ID:   "0a222b40-428b-47d8-bd7a-6b58e8d39a8f"
+  RAPP_SPEC_NAME: "rApp"
+
+  # InfluxDB (on RAN/monitoring node)
+  INFLUXDB_URL:    "http://192.168.5.216:32034"
+  INFLUXDB_ORGID:  "f53976b89c56046c"
+  INFLUXDB_BUCKET: "default"
+
+  # Prometheus (on RAN/monitoring node — for power endpoint)
+  PROM_URL: "http://192.168.5.216:9090"
+
+  # SMO self-reference (so rApp Helm values point back to this SMO)
+  SMO_INTERNAL_URL: "http://192.168.5.140:30080"
+
+  # SMO NBI auth
+  SMO_NBI_USER: "smo_admin"
+
+  # TFS (transport, unchanged)
+  TFS_HOST:     "http://192.168.202.50:8085"
+  TFS_USERNAME: "admin"
+# ---------------------------------------------------------------------------
+# Credentials are NOT stored in this file. Create the smo-secrets Secret
+# before applying this manifest, e.g. from a local env file containing
+# KEYCLOAK_CLIENT_SECRET, KEYCLOAK_PASSWORD, INFLUXDB_TOKEN, SMO_NBI_PASS,
+# TFS_PASSWORD (see .env.example):
+#   kubectl -n smo create secret generic smo-secrets --from-env-file=secrets.env

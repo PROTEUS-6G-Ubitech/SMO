@@ -1,0 +1,157 @@
+{
+  "orderDate": "2024-05-15T10:11:43Z",
+  "completionDate": null,
+  "expectedCompletionDate": "2025-05-21T16:30:53Z",
+  "requestedCompletionDate": "2025-05-21T16:30:53Z",
+  "requestedStartDate": "2024-10-14T13:43:43Z",
+  "startDate": "2024-05-15T10:11:43Z",
+  "@baseType": "BaseRootEntity",
+  "state": "INITIAL",
+  "@schemaLocation": null,
+  "@type": "ServiceOrder",
+  "href": null,
+  "category": null,
+  "description": "A service order for the 5G OAI, All-in-One chart",
+  "externalId": null,
+  "notificationContact": null,
+  "priority": null,
+  "note": [],
+  "serviceOrderItem": [
+    {
+      "@baseType": "BaseEntity",
+      "@schemaLocation": null,
+      "@type": null,
+      "href": null,
+      "action": "add",
+      "orderItemRelationship": [],
+      "state": "ACKNOWLEDGED",
+      "service": {
+        "serviceSpecification": {
+          "@baseType": "BaseEntity",
+          "@schemaLocation": null,
+          "@type": null,
+          "href": null,
+          "name": "service-spec-end-user-cfs",
+          "version": "1.2.0",
+          "targetServiceSchema": null,
+          "@referredType": null,
+          "id": "bb4f3d66-5350-49ea-8b31-ff325f149200"
+        },
+        "@baseType": "BaseEntity",
+        "@schemaLocation": null,
+        "@type": null,
+        "href": null,
+        "name": "service-spec-end-user-cfs",
+        "category": null,
+        "serviceType": null,
+        "place": [],
+        "relatedParty": [],
+        "serviceCharacteristic": [
+          {
+            "@baseType": "BaseRootEntity",
+            "@schemaLocation": null,
+            "@type": null,
+            "href": null,
+            "name": "Service name",
+            "valueType": "TEXT",
+            "value": {
+              "value": "oai-all-in-one",
+              "alias": null
+            }
+          },
+          {
+            "@baseType": "BaseRootEntity",
+            "@schemaLocation": null,
+            "@type": null,
+            "href": null,
+            "name": "Service package manager",
+            "valueType": "ENUM",
+            "value": {
+              "value": "helm",
+              "alias": null
+            }
+          },
+          {
+            "@baseType": "BaseRootEntity",
+            "@schemaLocation": null,
+            "@type": null,
+            "href": null,
+            "name": "Base service registry/repository URL",
+            "valueType": "TEXT",
+            "value": {
+              "value": "oci://registry.ubitech.eu/nsit/eu-projects/proteus-6g/functional-splits/",
+              "alias": null
+            }
+          },
+          {
+            "@baseType": "BaseRootEntity",
+            "@schemaLocation": null,
+            "@type": null,
+            "href": null,
+            "name": "Service artifact identifier in service registry/repository",
+            "valueType": "TEXT",
+            "value": {
+              "value": "oai-all-in-one",
+              "alias": null
+            }
+          },
+          {
+            "@baseType": "BaseRootEntity",
+            "@schemaLocation": null,
+            "@type": null,
+            "href": null,
+            "name": "Service artifact version",
+            "valueType": "TEXT",
+            "value": {
+              "value": "3.1.0",
+              "alias": null
+            }
+          },
+          {
+            "@baseType": "BaseRootEntity",
+            "@schemaLocation": null,
+            "@type": null,
+            "href": null,
+            "name": "Cluster Manager",
+            "valueType": "ENUM",
+            "value": {
+              "value": "Kubernetes",
+              "alias": null
+            }
+          },
+          {
+            "@baseType": "BaseRootEntity",
+            "@schemaLocation": null,
+            "@type": null,
+            "href": null,
+            "name": "Kubernetes Service Id",
+            "valueType": "TEXT",
+            "value": {
+              "value": "cf42504b-2034-4193-8466-cb7fdd1a7c62",
+              "alias": null
+            }
+          }
+        ],
+        "state": "feasibilityChecked",
+        "supportingResource": [],
+        "serviceRelationship": [],
+        "supportingService": []
+      },
+      "appointment": null
+    }
+  ],
+  "orderRelationship": [],
+  "relatedParty": [
+    {
+      "@baseType": "BaseRootEntity",
+      "@schemaLocation": null,
+      "@type": null,
+      "href": null,
+      "name": "UBITECH",
+      "role": "REQUESTER",
+      "@referredType": "SimpleUsername_Individual",
+      "id": "2c034f2b-4ecc-44cc-9af3-6633aa96b217",
+      "extendedInfo": null
+    }
+  ]
+}

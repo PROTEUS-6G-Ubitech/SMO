@@ -1,0 +1,81 @@
+{
+    "ietf-network-slice-service:network-slice-services": {
+        "slo-sle-templates": {
+            "slo-sle-template": [
+                {
+                    "id": "LOW-DELAY",
+                    "description": "Prefer direct link: delay <= 2ms",
+                    "slo-policy": {
+                        "metric-bound": [
+                            {
+                                "metric-type": "two-way-delay-maximum",
+                                "metric-unit": "milliseconds",
+                                "bound": 2
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "slice-service": [
+            {
+                "id": "slice-long",
+                "description": "Slice tolerant to intermediate hops",
+                "slo-sle-policy": {
+                    "slo-sle-template": "LOW-DELAY"
+                },
+                "sdps": {
+                    "sdp": [
+                        {
+                            "id": "Ethernet110",
+                            "node-id": "Phoenix-1",
+                            "attachment-circuits": {
+                                "attachment-circuit": [
+                                    {
+                                        "id": "ac-r1",
+                                        "ac-ipv4-address": "10.10.1.1",
+                                        "ac-ipv4-prefix-length": 24
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "id": "Ethernet220",
+                            "node-id": "Phoenix-2",
+                            "attachment-circuits": {
+                                "attachment-circuit": [
+                                    {
+                                        "id": "ac-r2",
+                                        "ac-ipv4-address": "10.10.2.1",
+                                        "ac-ipv4-prefix-length": 24
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                "connection-groups": {
+                    "connection-group": [
+                        {
+                            "id": "cg-long",
+                            "connectivity-type": "ietf-vpn-common:any-to-any",
+                            "connectivity-construct": [
+                                {
+                                    "id": "cc-long",
+                                    "a2a-sdp": [
+                                        {
+                                            "sdp-id": "Ethernet110"
+                                        },
+                                        {
+                                            "sdp-id": "Ethernet220"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

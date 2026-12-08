@@ -1,0 +1,88 @@
+{
+    "links": [
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-ru/eth1==5g-du/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-ru"}},   "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-du"}},   "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-du/eth1==5g-ru/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-du"}},   "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-ru"}},   "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-du/eth1==sw-midhaul/1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-du"}},      "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "sw-midhaul"}}, "endpoint_uuid": {"uuid": "1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-midhaul/1==5g-du/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-midhaul"}}, "endpoint_uuid": {"uuid": "1"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-du"}},      "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-midhaul/1==5g-cu/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-midhaul"}}, "endpoint_uuid": {"uuid": "1"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-cu"}},      "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-cu/eth1==sw-midhaul/1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-cu"}},      "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "sw-midhaul"}}, "endpoint_uuid": {"uuid": "1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-cu/eth2==sw-backhaul/2"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-cu"}},       "endpoint_uuid": {"uuid": "eth2"}},
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}}, "endpoint_uuid": {"uuid": "2"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-backhaul/2==5g-cu/eth2"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}}, "endpoint_uuid": {"uuid": "2"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-cu"}},       "endpoint_uuid": {"uuid": "eth2"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-backhaul/2==5g-cn/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}}, "endpoint_uuid": {"uuid": "2"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-cn"}},       "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-cn/eth1==sw-backhaul/2"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-cn"}},       "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}}, "endpoint_uuid": {"uuid": "2"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "5g-cn/eth1==data-network/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "5g-cn"}},        "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "data-network"}}, "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "data-network/eth1==5g-cn/eth1"}}, "link_type": "LINKTYPE_COPPER", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "data-network"}}, "endpoint_uuid": {"uuid": "eth1"}},
+                {"device_id": {"device_uuid": {"uuid": "5g-cn"}},        "endpoint_uuid": {"uuid": "eth1"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-midhaul/4==tfs-sdn-controller/mgmt"}}, "link_type": "LINKTYPE_MANAGEMENT", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-midhaul"}},         "endpoint_uuid": {"uuid": "4"}},
+                {"device_id": {"device_uuid": {"uuid": "tfs-sdn-controller"}}, "endpoint_uuid": {"uuid": "mgmt"}}
+            ]
+        },
+        {
+            "link_id": {"link_uuid": {"uuid": "sw-backhaul/4==tfs-sdn-controller/mgmt"}}, "link_type": "LINKTYPE_MANAGEMENT", "link_endpoint_ids": [
+                {"device_id": {"device_uuid": {"uuid": "sw-backhaul"}},        "endpoint_uuid": {"uuid": "4"}},
+                {"device_id": {"device_uuid": {"uuid": "tfs-sdn-controller"}}, "endpoint_uuid": {"uuid": "mgmt"}}
+            ]
+        }
+    ]
+}

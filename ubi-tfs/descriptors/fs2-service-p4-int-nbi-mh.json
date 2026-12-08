@@ -1,0 +1,57 @@
+{
+    "service_id": {
+        "context_id": {"context_uuid": {"uuid": "admin"}},
+        "service_uuid": {"uuid": "fs2-p4-service-int-midhaul"}
+    },
+    "name": "fs2-p4-service-int-midhaul",
+    "service_type": "SERVICETYPE_INT",
+    "service_endpoint_ids": [
+        {
+            "device_id": {"device_uuid": {"uuid": "sw-midhaul"}},
+            "endpoint_uuid": {"uuid": "1"}
+        },
+        {
+            "device_id": {"device_uuid": {"uuid": "sw-midhaul"}},
+            "endpoint_uuid": {"uuid": "2"}
+        }
+    ],
+    "service_config": {
+        "config_rules": [
+            {
+                "action": "CONFIGACTION_SET",
+                "custom": {
+                    "resource_key": "/settings",
+                    "resource_value": {
+                        "switch_info": [
+                            {
+                                "sw-midhaul": {
+                                    "arch": "v1model",
+                                    "dpid": 1,
+                                    "fwd_type": "bridging",
+                                    "routing_type": "simple",
+                                    "mac": "06:1f:f8:0b:ec:bd",
+                                    "ip": "192.168.5.226",
+                                    "int_port": {
+                                        "port_id": 3,
+                                        "port_type": "host",
+                                        "next_id": 2
+                                    }
+                                }
+                            }
+                        ],
+                        "int_collector_info": {
+                            "iface": "eth0",
+                            "mac": "46:e4:58:c6:74:53",
+                            "ip": "192.168.5.137",
+                            "port": 12345,
+                            "vlan_id": 4094,
+                            "duration_sec": 2000,
+                            "interval_sec": 1
+                        }
+                    }
+                }
+            }
+        ]
+    },
+    "service_constraints": []
+}

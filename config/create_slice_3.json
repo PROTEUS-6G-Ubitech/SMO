@@ -1,0 +1,107 @@
+{
+    "ietf-network-slice-service:network-slice-services": {
+        "slo-sle-templates": {
+            "slo-sle-template": [
+                {
+                    "id": "LOW-DELAY",
+                    "description": "Prefer direct link: delay <= 2ms",
+                    "slo-policy": {
+                        "metric-bound": [
+                            {
+                                "metric-type": "two-way-delay-maximum",
+                                "metric-unit": "milliseconds",
+                                "bound": 2
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "slice-service": [
+            {
+                "id": "slice-long",
+                "description": "Slice tolerant to intermediate hops",
+                "slo-sle-policy": {
+                    "slo-sle-template": "LOW-DELAY"
+                },
+                "sdps": {
+                    "sdp": [
+                        {
+                            "id": "T1.2",
+                            "node-id": "T1.2",
+                            "attachment-circuits": {
+                                "attachment-circuit": [
+                                    {
+                                        "id": "ac-r1",
+                                        "ac-ipv4-address": "10.10.1.1",
+                                        "ac-ipv4-prefix-length": 24
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "id": "T1.1",
+                            "node-id": "T1.1",
+                            "attachment-circuits": {
+                                "attachment-circuit": [
+                                    {
+                                        "id": "ac-r2",
+                                        "ac-ipv4-address": "10.10.2.1",
+                                        "ac-ipv4-prefix-length": 24
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "id": "T2.1",
+                            "node-id": "T2.1",
+                            "attachment-circuits": {
+                                "attachment-circuit": [
+                                    {
+                                        "id": "ac-r3",
+                                        "ac-ipv4-address": "10.10.3.1",
+                                        "ac-ipv4-prefix-length": 24
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "id": "T1.3",
+                            "node-id": "T1.3",
+                            "attachment-circuits": {
+                                "attachment-circuit": [
+                                    {
+                                        "id": "ac-r4",
+                                        "ac-ipv4-address": "10.10.4.1",
+                                        "ac-ipv4-prefix-length": 24
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                "connection-groups": {
+                    "connection-group": [
+                        {
+                            "id": "cg-long",
+                            "connectivity-type": "ietf-vpn-common:any-to-any",
+                            "connectivity-construct": [
+                                {
+                                    "id": "cc-p2mp",
+                                    "p2mp-sdp": {
+                                        "root-sdp-id": "T2.1",
+                                        "leaf-sdp-id": [
+                                            "T1.1",
+                                            "T1.2",
+                                            "T1.3"
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

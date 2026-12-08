@@ -1,0 +1,9 @@
+{
+  "id": "0a222b40-428b-47d8-bd7a-6b58e8d39a8f",
+  "name": "Energy Aware-FS - rApp",
+  "serviceSpecification": {
+    "id": "0a222b40-428b-47d8-bd7a-6b58e8d39a8f",
+    "name": "Energy Aware-FS - rApp",
+    "href": "http://host:port/tmf-api/serviceCatalogManagement/v4/serviceSpecification/"
+  }
+}
