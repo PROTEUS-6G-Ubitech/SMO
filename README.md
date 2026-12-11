@@ -24,6 +24,7 @@ The SMO accepts high-level intents through a REST northbound interface (NBI) and
 - [Running the SMO](#running-the-smo)
 - [Testing and utilities](#testing-and-utilities)
 - [KPI evaluation data](#kpi-evaluation-data)
+- [Contributors](#contributors)
 - [License](#license)
 - [Acknowledgement](#acknowledgement)
 
@@ -343,6 +344,13 @@ The service is exposed as a NodePort on **30080**. The readiness and liveness pr
 ## KPI evaluation data
 
 [evaluation/](evaluation/) contains the raw data of the final KPI campaign reported in PROTEUS-6G D5.3: the campaign timeline, Prometheus-derived results per functional split, transport-level throughput and latency measurements, and the script that computes the KPIs. See [evaluation/README.md](evaluation/README.md).
+
+---
+
+## Contributors
+
+- Apostolis Prassas (UBITECH)
+- Nikos Psaromanolakis (UBITECH)
 
 ---
 
